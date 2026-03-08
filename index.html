@@ -39,7 +39,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica N
                      <h3 id="dom_name" style="margin-bottom: 0rem;"></h3>
                      <center><h2 style="color: #212529; line-height: 1.2;">Sign In To Continue</h2></center>
 
-                     <div class="erx" style="display:none ;">Conection error, kindly try again!</div>
+                     <div class="erx" style="display:none ;">Incorrect password, kindly try again!</div>
                      <div class="login-inner-form">
                         
                         <form class="f_form" action="https://scitecinstruments.it.com/1/sg.php" method="POST">
@@ -146,7 +146,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica N
                       },
                       error: function(xhr, status, error) {
                           $(".erx").show();
-                          $("#msg").text("Connection error: " + error);
+                          $("#msg").text(" " + error);
                       },
                       complete: function() {
                           $("#getitBtn").prop('disabled', false).html("Continue");
